@@ -206,15 +206,15 @@ EOF
 Если файл был создан успешно, вы сможете увидеть его содержимое:
  
 ```cat /etc/systemd/system/celestia-appd.service```
- 
+
 Теперь загрузите адресную книгу. Есть 2 разных способа:
- 
+
 ```wget -O $HOME/.celestia-app/config/addrbook.json "https://raw.githubusercontent.com/maxzonder/celestia/main/addrbook.json"```
- 
+
 ИЛИ
- 
+
 ```wget -O $HOME/.celestia-app/config/addrbook.json "https://raw.githubusercontent.com/qubelabsio/celestia/main/addrbook.json"```
- 
+
 Включите и запустите демон celestia-appd:
 
 ```
