@@ -202,7 +202,7 @@ LimitNOFILE=4096
 WantedBy=multi-user.target
 EOF
 ```
- 
+
 Если файл был создан успешно, вы сможете увидеть его содержимое:
  
 ```cat /etc/systemd/system/celestia-appd.service```
