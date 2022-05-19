@@ -1,1 +1,1 @@
-Welcome to the Celestia-Docs-Russian-translation- wiki!
+Добро пожаловать в русский перевод документации Celestia!
